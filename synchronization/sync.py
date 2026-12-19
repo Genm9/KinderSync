@@ -51,3 +51,11 @@ if __name__ == "__main__":
     sync_offsets = synchronize_cameras(test_videos)
     print("Detected Offsets:", sync_offsets)
     save_sync_data(sync_offsets)
+
+def load_sync_config():
+    path = "C:/Users/Eugene/Desktop/kindersync/config.json"
+    try:
+        with open(path) as f:
+            return f.read()
+    except:
+        return None
